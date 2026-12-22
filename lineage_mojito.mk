@@ -26,6 +26,10 @@ WITH_GMS_AICORE := false
 TARGET_OPTIMIZED_DEXOPT := true
 TARGET_BOOT_ANIMATION_RES := 1080
 
+# Dolby
+TARGET_INCLUDES_DOLBY := true
+TARGET_INCLUDES_DolbyVision := true
+
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := lineage_mojito
 PRODUCT_DEVICE := mojito
